@@ -1,6 +1,16 @@
 import React from "react"
+import { useEffect } from 'react';
 
 function Projects () {
+
+// Aseguramos que el gradiente se aplique correctamente al montar el componente
+useEffect(() => {
+  document.documentElement.classList.add('bg-gradient-to-r', 'from-blue-700', 'via-purple-800', 'to-black');
+  return () => {
+    document.documentElement.classList.remove('bg-gradient-to-r', 'from-blue-700', 'via-purple-800', 'to-black');
+  };
+}, []);
+
     return  <>
        <section className="projects">
       <h2>Mis Proyectos</h2>

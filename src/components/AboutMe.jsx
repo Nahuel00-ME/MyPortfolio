@@ -1,10 +1,12 @@
 import React from 'react'
 
+
 function AboutMe() {
+  
 
   return (
     
-      <div className="flex flex-col items-center bg-gray-800 p-8">
+      <div className="flex flex-col items-center bg-gradient-to-r', 'from-blue-700', 'via-purple-800', 'to-black p-8">
         <h2 className="text-5xl text-black font-bold mb-8">
           Sobre mí
         </h2>
