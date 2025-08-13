@@ -41,6 +41,8 @@ const TechStack = () => {
           </div>
         ))}
       </div>
+
+      
     </section>
   );
 };
