@@ -1,5 +1,5 @@
 import React from "react"
-
+import MiniSakumu from '../images/MiniSakumu.png'
 function Projects () {
 
     return  <>
@@ -7,7 +7,7 @@ function Projects () {
       <h2 className="text-5xl font-bold text-center">Mis Proyectos</h2>
       <div className="project-card">
         <div className="project-image">
-          <img src={'images/perfil_provisorio.jpeg'} alt="Mi proyecto" />
+          <img src={MiniSakumu} alt="Mi proyecto" />
           <div className="text-xl text-black   flex gap-5  ">
             <a href="https://demo-link.com" target="_blank" rel="noreferrer"
              className="bg-blue-200 text-3xl  border-4 border-solid rounded-xl ">
