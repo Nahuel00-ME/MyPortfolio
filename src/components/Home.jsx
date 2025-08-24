@@ -1,7 +1,6 @@
 import React from 'react'
-import { useEffect } from 'react';
 import { FaLinkedin ,FaGithub } from "react-icons/fa";
-import jake_triste from '../images/jake_triste.png';
+import MiPerfil from '../images/Mi-Perfil.png';
 
 
 function Home() {
@@ -20,7 +19,7 @@ function Home() {
 
                 <div className="flex-1 flex justify-center items-center p-8">
           <img
-            src={jake_triste}
+            src={MiPerfil}
             alt="Perfil de Nahuel"
             className="max-w-[70%] md:max-w-[60%] rounded-full border-4 border-white object-cover shadow-lg transition-transform duration-300 hover:scale-105"
           />
