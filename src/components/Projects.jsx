@@ -1,6 +1,6 @@
 import React from "react"
 import MiniSakumu from '../images/MiniSakumu.png'
-import MiniPrevionex from '../images/MiniPrevionex.png'
+import MiniPrevionex from '../images/Previonex.jpg'
 function Projects () {
 
     return  <>
@@ -8,7 +8,7 @@ function Projects () {
       <h2 className="text-5xl font-bold text-center">Mis Proyectos</h2>
       <div className="project-card">
         <div className="project-image">
-          <img src={MiniSakumu} alt="Mi proyecto" />
+          <img src={MiniSakumu} alt="Mi proyecto"  classname="mx-auto rounded-lg shadow-lg"/>
           <div className="text-xl text-black   flex gap-5  ">
             <a href="https://demo-link.com" target="_blank" rel="noreferrer"
              className="bg-blue-200 text-3xl  border-4 border-solid rounded-xl ">
@@ -28,7 +28,7 @@ function Projects () {
        <section className="bg-gray-100 pt-12 pb-12 px-6 md:px-20 border-2 border-gray-400">
       <div className="project-card">
         <div className="project-image">
-          <img src={MiniPrevionex} alt="Mi proyecto" />
+          <img src={MiniPrevionex} alt="Mi proyecto"  classname="mx-auto rounded-lg shadow-lg"/>
           <div className="text-xl text-black   flex gap-5  ">
             <a href="https://nahuel00-me.github.io/Previonex/index.html" target="_blank" rel="noreferrer"
              className="bg-blue-200 text-3xl  border-4 border-solid rounded-xl ">
