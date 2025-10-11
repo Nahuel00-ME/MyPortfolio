@@ -25,7 +25,7 @@ function Home() {
           />
         </div>
       </div>
-      <div className='flex flex-row items-center ml-8 mt-8 space-x-4'>
+      <div className='flex flex-row items-center ml-4 mt-4 space-x-4'>
       <h3 className=' text-2xl justify-center font-bold'>Redes Sociales:</h3>
       <div className="flex-1 flex  mt-8 space-x-4">
         <a href="https://www.linkedin.com/in/nahuelmendoza-pro/" target="_blank" rel="noopener noreferrer" 
