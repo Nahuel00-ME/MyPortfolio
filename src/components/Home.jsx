@@ -1,6 +1,6 @@
 import React from 'react'
 import { FaLinkedin ,FaGithub } from "react-icons/fa";
-import MiPerfil from '../images/Mi-Perfil.png';
+import MiPerfil from '../images/Mi-Perfil.jpeg';
 
 
 function Home() {
